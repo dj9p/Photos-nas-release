@@ -1,8 +1,8 @@
-version: 1.0.1
+version: 1.0.2
 files:
-  - url: Photos-NAS-Setup-1.0.1.exe
-    sha512: lwIGnxr/IIUddKmapP56ztB9bBmhIrIS+M1fzgOK3wVD0TOnIKkCQa8e0eZyjsRaSMdej3XcTBjZz9mjQt6MgA==
-    size: 78261352
-path: Photos-NAS-Setup-1.0.1.exe
-sha512: lwIGnxr/IIUddKmapP56ztB9bBmhIrIS+M1fzgOK3wVD0TOnIKkCQa8e0eZyjsRaSMdej3XcTBjZz9mjQt6MgA==
-releaseDate: '2026-11-22T19:05:54.825Z'
+  - url: Photos-NAS-Setup-1.0.2.exe
+    sha512: FtrCqN6BVZm7CckYDlqwQHcLNo5DeCyXfxGLDAtK41o2RwEwpqDwdc9x5Xbi4aVEML5msmnBRL2JcD4SOhRFuA==
+    size: 78262593
+path: Photos-NAS-Setup-1.0.2.exe
+sha512: FtrCqN6BVZm7CckYDlqwQHcLNo5DeCyXfxGLDAtK41o2RwEwpqDwdc9x5Xbi4aVEML5msmnBRL2JcD4SOhRFuA==
+releaseDate: '2026-12-14T08:42:45.886Z'
